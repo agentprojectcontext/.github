@@ -1,16 +1,38 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/agentprojectcontext/agentprojectcontext/main/assets/banner.png" alt="Agent Project Context" width="800">
-</p>
+# Agent Project Context
 
-<p align="center">
-  A portable, open convention for storing project-level AI agent context inside a repository.<br>
-  One context layer. Any IDE. Your projects stay yours.
-</p>
+A filesystem convention for storing project-level AI agent context inside a repository.
 
-<p align="center">
-  <a href="https://github.com/agentprojectcontext/agentprojectcontext/blob/main/docs/APC-SPEC.md">Specification</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/agentprojectcontext/agentprojectcontext/blob/main/docs/APC-OVERVIEW.md">Overview</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/agentprojectcontext/apx">APX — reference implementation</a>
-</p>
+> New to APC? Read the [documentation](https://agentprojectcontext.com).
+
+---
+
+Every AI coding tool today stores its agent state in its own folder. A project that uses two tools
+ends up with two folders, two agent definitions, two memory files — all drifting out of sync.
+
+APC proposes a single, project-owned directory — `.apc/` — committed alongside the code.
+Any tool or runtime that implements the convention can read and write to it.
+
+## What APC defines
+
+APC is a filesystem convention. It specifies:
+
+- **Project metadata** — name, version, protocol version
+- **Agent definitions** — role, model, skills, language, description
+- **Durable memory** — per-agent `memory.md` that survives across sessions
+- **Session records** — lightweight audit trail of what each agent did
+- **Skill registry** — reusable prompt fragments agents can import
+- **Tool hints** — optional MCP server declarations
+
+APC does not define how runtimes execute agents, how models are called, or how UIs work.
+It defines only what a project stores on disk.
+
+## Relationship to MCP
+
+[Model Context Protocol](https://modelcontextprotocol.io) handles the wire protocol between agents
+and external tools. APC handles the project context layer. They operate at different levels and
+are designed to work together.
+
+## This organization contains
+
+- **[apc](https://github.com/agentprojectcontext/apc)** — specification and documentation source
+- **[apx](https://github.com/agentprojectcontext/apx)** — reference implementation (daemon + CLI)
