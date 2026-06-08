@@ -4,6 +4,8 @@ A filesystem convention for storing project-level AI agent context inside a repo
 
 > New to APC? Read the [documentation](https://agentprojectcontext.com).
 
+![APC — one neutral context layer, any compatible tool reads it](https://agentprojectcontext.com/images/apc-context-flow.webp)
+
 ---
 
 Every AI coding tool today stores its agent state in its own folder. A project that uses two tools
