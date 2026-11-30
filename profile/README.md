@@ -37,4 +37,4 @@ are designed to work together.
 ## This organization contains
 
 - **[apc](https://github.com/agentprojectcontext/apc)** — specification and documentation source
-- **[apx](https://github.com/agentprojectcontext/apx)** — reference implementation (daemon + CLI)
+- **[APX Agent](https://apxagent.app/)** — an open-source team of AI agents that runs on your machine. [Source code and releases](https://github.com/agentprojectcontext/apx).
